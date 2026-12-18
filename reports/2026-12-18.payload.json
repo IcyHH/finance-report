@@ -1,0 +1,940 @@
+{
+  "generated_at": "2026-12-18T11:51:12",
+  "profile": {
+    "投资周期": "中期",
+    "时间窗口小时": 30,
+    "个股直接检索": true,
+    "官方信披_巨潮公告": true,
+    "信披回看小时": 168,
+    "数据终端_akshare": true,
+    "报告Watch上限": 15,
+    "报告每关键词上限": 3
+  },
+  "source_status": [
+    {
+      "name": "华尔街见闻",
+      "tier": "T3",
+      "status": "✅ 抓取 63 条 / 相关 20 条"
+    },
+    {
+      "name": "东方财富-合作要闻",
+      "tier": "T3",
+      "status": "✅ 抓取 96 条 / 相关 27 条"
+    },
+    {
+      "name": "36氪-资讯",
+      "tier": "T3",
+      "status": "⚠️ 解析为空（信源静默降级，待验证）"
+    },
+    {
+      "name": "36氪-快讯",
+      "tier": "T3",
+      "status": "⚠️ 解析为空（信源静默降级，待验证）"
+    },
+    {
+      "name": "英为财情-资讯",
+      "tier": "T3",
+      "status": "✅ 抓取 10 条 / 相关 0 条"
+    },
+    {
+      "name": "新浪-国内焦点",
+      "tier": "T3",
+      "status": "✅ 抓取 15 条 / 相关 0 条"
+    },
+    {
+      "name": "新浪-国际焦点",
+      "tier": "T3",
+      "status": "✅ 抓取 15 条 / 相关 0 条"
+    },
+    {
+      "name": "CNBC-Top News",
+      "tier": "T2",
+      "status": "✅ 抓取 30 条 / 相关 0 条"
+    },
+    {
+      "name": "MarketWatch-Top Stories",
+      "tier": "T2",
+      "status": "✅ 抓取 10 条 / 相关 0 条"
+    },
+    {
+      "name": "巨潮公告·星源材质",
+      "tier": "T1",
+      "status": "✅ 抓取 20 条 / 相关 0 条"
+    },
+    {
+      "name": "Google News检索·星源材质",
+      "tier": "T3",
+      "status": "✅ 抓取 8 条 / 相关 2 条"
+    },
+    {
+      "name": "Bing新闻检索·星源材质",
+      "tier": "T3",
+      "status": "✅ 抓取 10 条 / 相关 2 条"
+    },
+    {
+      "name": "巨潮公告·中无人机",
+      "tier": "T1",
+      "status": "✅ 抓取 20 条 / 相关 2 条"
+    },
+    {
+      "name": "Google News检索·中无人机",
+      "tier": "T3",
+      "status": "✅ 抓取 42 条 / 相关 1 条"
+    },
+    {
+      "name": "Bing新闻检索·中无人机",
+      "tier": "T3",
+      "status": "✅ 抓取 7 条 / 相关 0 条"
+    },
+    {
+      "name": "巨潮公告·康美药业",
+      "tier": "T1",
+      "status": "✅ 抓取 20 条 / 相关 0 条"
+    },
+    {
+      "name": "Google News检索·康美药业",
+      "tier": "T3",
+      "status": "❌ 抓取失败：HTTP Error 429: Too Many Requests（信源静默降级，待验证）"
+    },
+    {
+      "name": "Bing新闻检索·康美药业",
+      "tier": "T3",
+      "status": "✅ 抓取 12 条 / 相关 0 条"
+    },
+    {
+      "name": "巨潮公告·广汽集团",
+      "tier": "T1",
+      "status": "✅ 抓取 20 条 / 相关 0 条"
+    },
+    {
+      "name": "Google News检索·广汽集团",
+      "tier": "T3",
+      "status": "✅ 抓取 47 条 / 相关 2 条"
+    },
+    {
+      "name": "Bing新闻检索·广汽集团",
+      "tier": "T3",
+      "status": "✅ 抓取 12 条 / 相关 1 条"
+    },
+    {
+      "name": "巨潮公告·节能风电",
+      "tier": "T1",
+      "status": "✅ 抓取 20 条 / 相关 0 条"
+    },
+    {
+      "name": "Google News检索·节能风电",
+      "tier": "T3",
+      "status": "✅ 抓取 14 条 / 相关 4 条"
+    },
+    {
+      "name": "Bing新闻检索·节能风电",
+      "tier": "T3",
+      "status": "✅ 抓取 11 条 / 相关 0 条"
+    }
+  ],
+  "items": [
+    {
+      "title": "[公告] 中无人机 北京市嘉源律师事务所关于中航（成都）无人机系统股份有限公司2026年第三次临时股东会的法律意见书",
+      "link": "http://static.cninfo.com.cn/finalpage/2026-12-17/1225730252.PDF",
+      "source": "巨潮公告·中无人机",
+      "tier": "T1",
+      "published": "2026-12-17 00:00",
+      "relevance": "直接",
+      "match": "中无人机",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡→候选🔴",
+      "impact": 2
+    },
+    {
+      "title": "[公告] 中无人机 中无人机2026年第三次临时股东会决议公告",
+      "link": "http://static.cninfo.com.cn/finalpage/2026-12-17/1225730254.PDF",
+      "source": "巨潮公告·中无人机",
+      "tier": "T1",
+      "published": "2026-12-17 00:00",
+      "relevance": "直接",
+      "match": "中无人机",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡→候选🔴",
+      "impact": 2
+    },
+    {
+      "title": "投票比例为7-2！日本央行加息25个基点至1.5%，创1989年泡沫经济时期以来最快的货币收紧步伐",
+      "link": "https://wallstreetcn.com/articles/3788405",
+      "source": "华尔街见闻",
+      "tier": "T3",
+      "published": "2026-12-18 11:23",
+      "relevance": "主题",
+      "match": "加息",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "美联储还会救市吗？高盛称最早也要等到2027年春季，AI逆转时的降息缓冲短期指望不上",
+      "link": "https://wallstreetcn.com/articles/3788402",
+      "source": "华尔街见闻",
+      "tier": "T3",
+      "published": "2026-12-18 11:17",
+      "relevance": "主题",
+      "match": "美联储",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "创业板高开低走盘中翻绿，半导体一度拉升，大消费活跃，恒指、恒科指冲高回落，泡泡玛特早盘曾涨5%",
+      "link": "https://wallstreetcn.com/articles/3788395",
+      "source": "华尔街见闻",
+      "tier": "T3",
+      "published": "2026-12-18 10:38",
+      "relevance": "间接",
+      "match": "半导体",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "德银：黄金定价逻辑已变！无惧高利率的背后，是四大资金在对冲“货币贬值”",
+      "link": "https://wallstreetcn.com/articles/3788398",
+      "source": "华尔街见闻",
+      "tier": "T3",
+      "published": "2026-12-18 10:26",
+      "relevance": "主题",
+      "match": "央行",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "一个月举牌6家公司！这类ETF成科技股行情“中流砥柱”",
+      "link": "https://wallstreetcn.com/articles/3788400",
+      "source": "华尔街见闻",
+      "tier": "T3",
+      "published": "2026-12-18 10:21",
+      "relevance": "间接",
+      "match": "半导体",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "摩根士丹利：AI借贷潮或在2027年接近峰值",
+      "link": "https://wallstreetcn.com/articles/3788397",
+      "source": "华尔街见闻",
+      "tier": "T3",
+      "published": "2026-12-18 09:55",
+      "relevance": "间接",
+      "match": "人工智能",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "“到目前为止”失望，特朗普再批美联储应降息，并点名自己挑选的主席沃什",
+      "link": "https://wallstreetcn.com/articles/3788393",
+      "source": "华尔街见闻",
+      "tier": "T3",
+      "published": "2026-12-18 09:54",
+      "relevance": "主题",
+      "match": "美联储",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "资深央行记者：特朗普政府多路施压美联储降息，美联储反而可能越加越猛、来彰显独立性",
+      "link": "https://wallstreetcn.com/articles/3788394",
+      "source": "华尔街见闻",
+      "tier": "T3",
+      "published": "2026-12-18 09:33",
+      "relevance": "主题",
+      "match": "美联储",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "华尔街见闻早餐FM-Radio | 2026年12月18日",
+      "link": "https://wallstreetcn.com/articles/3788385",
+      "source": "华尔街见闻",
+      "tier": "T3",
+      "published": "2026-12-18 07:22",
+      "relevance": "主题",
+      "match": "关税",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "美股强势逼空！纳指暴涨超4%，英伟达领衔芯片股反攻，AI交易重新升温",
+      "link": "https://wallstreetcn.com/articles/3788375",
+      "source": "华尔街见闻",
+      "tier": "T3",
+      "published": "2026-12-18 05:00",
+      "relevance": "间接",
+      "match": "半导体",
+      "emotion": "🟡",
+      "emotion_hits": [
+        "暴涨"
+      ],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "马斯克旗下Grok被诉：涉嫌诱导用户赌博成瘾并自杀，AI安全风险再受审视",
+      "link": "https://wallstreetcn.com/articles/3788383",
+      "source": "华尔街见闻",
+      "tier": "T3",
+      "published": "2026-12-18 04:57",
+      "relevance": "间接",
+      "match": "人工智能",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "欧洲央行官员考虑进一步加息，通胀回落慢于预期",
+      "link": "https://wallstreetcn.com/articles/3788373",
+      "source": "华尔街见闻",
+      "tier": "T3",
+      "published": "2026-12-18 02:13",
+      "relevance": "主题",
+      "match": "加息",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "银保分红险的“快钱”时代落幕",
+      "link": "https://wallstreetcn.com/articles/3788368",
+      "source": "华尔街见闻",
+      "tier": "T3",
+      "published": "2026-12-17 23:58",
+      "relevance": "主题",
+      "match": "降息",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "美光溢价20%入股！Wolfspeed获6亿美元战略合作，携手布局HBM先进封装，盘前暴涨37%",
+      "link": "https://wallstreetcn.com/articles/3788359",
+      "source": "华尔街见闻",
+      "tier": "T3",
+      "published": "2026-12-17 23:10",
+      "relevance": "间接",
+      "match": "半导体",
+      "emotion": "🟡",
+      "emotion_hits": [
+        "暴涨"
+      ],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "激光雷达下探至13万元以内，一汽-大众反攻纯电家轿市场",
+      "link": "https://wallstreetcn.com/articles/3788360",
+      "source": "华尔街见闻",
+      "tier": "T3",
+      "published": "2026-12-17 22:28",
+      "relevance": "间接",
+      "match": "新能源",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "能源冲击持续，欧洲央行如期加息25个基点，2027年通胀预期上调至3.1%",
+      "link": "https://wallstreetcn.com/articles/3788356",
+      "source": "华尔街见闻",
+      "tier": "T3",
+      "published": "2026-12-17 21:36",
+      "relevance": "主题",
+      "match": "加息",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "无人参与的反弹，高盛交易主管：目前像超卖反弹，债市才是真正试金石",
+      "link": "https://wallstreetcn.com/articles/3788355",
+      "source": "华尔街见闻",
+      "tier": "T3",
+      "published": "2026-12-17 21:09",
+      "relevance": "间接",
+      "match": "半导体",
+      "emotion": "🟡",
+      "emotion_hits": [
+        "暴涨"
+      ],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "不加息！英国央行意外按兵不动，下调明年通胀预测，暗示2月仍可能加息",
+      "link": "https://wallstreetcn.com/articles/3788351",
+      "source": "华尔街见闻",
+      "tier": "T3",
+      "published": "2026-12-17 20:35",
+      "relevance": "主题",
+      "match": "加息",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "铜价跌至一年低点，82.3万吨库存堆积美国仓库，关税交易要崩了？",
+      "link": "https://wallstreetcn.com/articles/3788336",
+      "source": "华尔街见闻",
+      "tier": "T3",
+      "published": "2026-12-17 18:34",
+      "relevance": "主题",
+      "match": "关税",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "英伟达还能当多久的“AI央行”？",
+      "link": "https://wallstreetcn.com/articles/3788328",
+      "source": "华尔街见闻",
+      "tier": "T3",
+      "published": "2026-12-17 16:15",
+      "relevance": "主题",
+      "match": "央行",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "芯片股杀回来了！费城半导体指数重返技术性牛市",
+      "link": "https://stock.eastmoney.com/news/11228,202612183958852078.html",
+      "source": "东方财富-合作要闻",
+      "tier": "T3",
+      "published": "2026-12-18 10:31",
+      "relevance": "间接",
+      "match": "半导体",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "但斌透露最新持仓动向：硬件仅留英伟达和英特尔 已重点转向重仓AI应用",
+      "link": "https://finance.eastmoney.com/news/1345,202612183958850534.html",
+      "source": "东方财富-合作要闻",
+      "tier": "T3",
+      "published": "2026-12-18 10:24",
+      "relevance": "间接",
+      "match": "人工智能",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "美联储加息空间几乎耗尽？机构研判：黄金明年有望重返5000美元",
+      "link": "https://hk.eastmoney.com/news/11617,202612183958827360.html",
+      "source": "东方财富-合作要闻",
+      "tier": "T3",
+      "published": "2026-12-18 09:47",
+      "relevance": "主题",
+      "match": "美联储",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "“不求同年同月升”！英欧打起退堂鼓 全球加息阵营要散伙？",
+      "link": "https://futures.eastmoney.com/news/11233,202612183958817759.html",
+      "source": "东方财富-合作要闻",
+      "tier": "T3",
+      "published": "2026-12-18 09:47",
+      "relevance": "主题",
+      "match": "美联储",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "AI周期拐点将至？大摩：融资热潮2027年攀上高峰 后续逐步降温！",
+      "link": "https://finance.eastmoney.com/news/1344,202612183958597410.html",
+      "source": "东方财富-合作要闻",
+      "tier": "T3",
+      "published": "2026-12-18 08:29",
+      "relevance": "间接",
+      "match": "人工智能",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "96亿净流入股票ETF！昨日ETF资金流向一览",
+      "link": "https://stock.eastmoney.com/news/11868,202612183958545535.html",
+      "source": "东方财富-合作要闻",
+      "tier": "T3",
+      "published": "2026-12-18 08:00",
+      "relevance": "间接",
+      "match": "半导体",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "12月18日投资日历 | 第九届GAIR全球人工智能与机器人大会开幕",
+      "link": "https://finance.eastmoney.com/news/11848,202612183958543769.html",
+      "source": "东方财富-合作要闻",
+      "tier": "T3",
+      "published": "2026-12-18 07:59",
+      "relevance": "间接",
+      "match": "人工智能",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "施压升级？特朗普再次“开炮”：美联储应降息 对沃什感到失望！",
+      "link": "https://stock.eastmoney.com/news/11722,202612183958550987.html",
+      "source": "东方财富-合作要闻",
+      "tier": "T3",
+      "published": "2026-12-18 07:55",
+      "relevance": "主题",
+      "match": "美联储",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "端侧AI再迎政策“东风” 机构看好智能终端开启新篇章(附股)",
+      "link": "https://finance.eastmoney.com/news/11822,202612183958485661.html",
+      "source": "东方财富-合作要闻",
+      "tier": "T3",
+      "published": "2026-12-18 07:50",
+      "relevance": "间接",
+      "match": "人工智能",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "全球市场：纳指涨超4% 费城半导体指数涨逾8% 英伟达涨超11%",
+      "link": "https://stock.eastmoney.com/news/11784,202612183958336379.html",
+      "source": "东方财富-合作要闻",
+      "tier": "T3",
+      "published": "2026-12-18 06:15",
+      "relevance": "间接",
+      "match": "半导体",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "东方财富财经早餐 12月18日周五",
+      "link": "https://finance.eastmoney.com/news/1344,202612173958254765.html",
+      "source": "东方财富-合作要闻",
+      "tier": "T3",
+      "published": "2026-12-18 06:00",
+      "relevance": "主题",
+      "match": "关税",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "欧洲央行年内第三次加息！明年通胀预期从2.5%大幅上调至3.1%",
+      "link": "https://finance.eastmoney.com/news/1352,202612173958262556.html",
+      "source": "东方财富-合作要闻",
+      "tier": "T3",
+      "published": "2026-12-18 05:35",
+      "relevance": "主题",
+      "match": "加息",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "美光豪掷250亿美元布局HBM先进封装！溢价20%入股碳化硅巨头",
+      "link": "https://stock.eastmoney.com/news/11228,202612173958291883.html",
+      "source": "东方财富-合作要闻",
+      "tier": "T3",
+      "published": "2026-12-18 05:33",
+      "relevance": "间接",
+      "match": "人工智能",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "美联储哈马克预计明年还需加息数次 古尔斯比警告AI热潮推高通胀",
+      "link": "https://stock.eastmoney.com/news/11722,202612173958288530.html",
+      "source": "东方财富-合作要闻",
+      "tier": "T3",
+      "published": "2026-12-18 03:51",
+      "relevance": "间接",
+      "match": "人工智能",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "高盛预计AI投资增速将见顶 美股面临重新定价风险",
+      "link": "https://stock.eastmoney.com/news/11228,202612173958244792.html",
+      "source": "东方财富-合作要闻",
+      "tier": "T3",
+      "published": "2026-12-18 02:28",
+      "relevance": "间接",
+      "match": "人工智能",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "欧洲央行加息25个基点 符合市场预期",
+      "link": "https://finance.eastmoney.com/news/1345,202612173958153031.html",
+      "source": "东方财富-合作要闻",
+      "tier": "T3",
+      "published": "2026-12-17 21:15",
+      "relevance": "主题",
+      "match": "加息",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "12月17日东方财富财经晚报（附新闻联播）",
+      "link": "https://finance.eastmoney.com/news/1353,202612173958106521.html",
+      "source": "东方财富-合作要闻",
+      "tier": "T3",
+      "published": "2026-12-17 21:00",
+      "relevance": "主题",
+      "match": "关税",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "英国央行意外维持基准利率在4%不变",
+      "link": "https://finance.eastmoney.com/news/1345,202612173958088855.html",
+      "source": "东方财富-合作要闻",
+      "tier": "T3",
+      "published": "2026-12-17 20:00",
+      "relevance": "主题",
+      "match": "加息",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "今夜全线拉升！“大空头”重大转向！AI交易再度活跃",
+      "link": "https://stock.eastmoney.com/news/11228,202612173958084292.html",
+      "source": "东方财富-合作要闻",
+      "tier": "T3",
+      "published": "2026-12-17 19:48",
+      "relevance": "间接",
+      "match": "半导体",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "算力用电“吃掉”8.5个三峡大坝？电力股迎价值重估",
+      "link": "https://finance.eastmoney.com/news/11137,202612173958032045.html",
+      "source": "东方财富-合作要闻",
+      "tier": "T3",
+      "published": "2026-12-17 18:34",
+      "relevance": "间接",
+      "match": "人工智能",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "时近年末又见地方银行存款降息！成都部分银行今起调降三年期、五年期定存利率15个BP",
+      "link": "https://stock.eastmoney.com/news/11219,202612173958028071.html",
+      "source": "东方财富-合作要闻",
+      "tier": "T3",
+      "published": "2026-12-17 18:22",
+      "relevance": "主题",
+      "match": "降息",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "美股科技股盘前普涨 芯片股延续反弹 英伟达涨超4%",
+      "link": "https://finance.eastmoney.com/news/1345,202612173957978219.html",
+      "source": "东方财富-合作要闻",
+      "tier": "T3",
+      "published": "2026-12-17 17:17",
+      "relevance": "间接",
+      "match": "半导体",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "AI推理引爆KVCache容量！三星预警存储新瓶颈 机构：SSD或成明年技术主线",
+      "link": "https://finance.eastmoney.com/news/1355,202612173957933851.html",
+      "source": "东方财富-合作要闻",
+      "tier": "T3",
+      "published": "2026-12-17 16:09",
+      "relevance": "间接",
+      "match": "人工智能",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "对冲基金日元空头押注激增四倍！日本当局干预风险升温",
+      "link": "https://forex.eastmoney.com/news/11142,202612173957930275.html",
+      "source": "东方财富-合作要闻",
+      "tier": "T3",
+      "published": "2026-12-17 16:06",
+      "relevance": "主题",
+      "match": "央行",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "芯片业明年大考？华尔街老将：AI热潮恐重蹈互联网泡沫覆辙！",
+      "link": "https://finance.eastmoney.com/news/1355,202612173957905056.html",
+      "source": "东方财富-合作要闻",
+      "tier": "T3",
+      "published": "2026-12-17 15:39",
+      "relevance": "间接",
+      "match": "人工智能",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "7连阳后 上证指数“终于”收阴！午后多只宽基ETF再度爆量",
+      "link": "https://stock.eastmoney.com/news/11622,202612173957904276.html",
+      "source": "东方财富-合作要闻",
+      "tier": "T3",
+      "published": "2026-12-17 15:23",
+      "relevance": "间接",
+      "match": "光伏",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "港股异动丨碳酸锂期货大涨催化，锂电池股盘初拉升，星源材质涨超4%财经新闻Financial News - AAstocks",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbUkwMnRTMFRhVnF2MXRnaWJ6Q2ZmaEpBX2N6cHVoNlhSbzV0TlZ4T1c0bUxiODRyZ3FHa29adE85Wkxvd2lzbkc3dkFzZ2UwaU1jSlNmaWhGbDRqeDAzU1VpUXBkcmZKN3hQRU5BVjdpVTZFT0FFT29QRGo2UEhPN3VGZlQ?oc=5",
+      "source": "Google News检索·星源材质",
+      "tier": "T3",
+      "published": "2026-12-18 09:47",
+      "relevance": "直接",
+      "match": "星源材质",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "星源材质：12月16日融资买入5946.67万元，融资融券余额9.27亿元 - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBia1p0a0dmRzRfYUZScF8yTlVHSmtHMU12VHpfdUdXQzVyWUpDZjZqcDhxSlhIZlBRZWZ1VkxZTVRnWUZqczdGaVROMnFvX0dJb3c?oc=5",
+      "source": "Google News检索·星源材质",
+      "tier": "T3",
+      "published": "2026-12-17 12:56",
+      "relevance": "直接",
+      "match": "星源材质",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "碳酸锂期货大涨催化，锂电池股盘初拉升，星源材质涨超4%",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24adaa90784ae79711caf5909f4d2e&url=https%3a%2f%2fwww.sohu.com%2fa%2f1116470859_121157270&c=11472996526810775523&mkt=en-us",
+      "source": "Bing新闻检索·星源材质",
+      "tier": "T3",
+      "published": "2026-12-17 20:00",
+      "relevance": "直接",
+      "match": "星源材质",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "港股异动丨碳酸锂期货大涨催化，锂电池股盘初拉升，星源材质涨超4%",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24adaa90784ae79711caf5909f4d2e&url=https%3a%2f%2fwww.sohu.com%2fa%2f1116467282_122014422&c=10962677816733992520&mkt=en-us",
+      "source": "Bing新闻检索·星源材质",
+      "tier": "T3",
+      "published": "2026-12-17 20:02",
+      "relevance": "直接",
+      "match": "星源材质",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "12月17日航空ETF富国基金份额减少50万份，重仓股洪都航空、万丰奥威、中无人机_基金提醒_雷达 - 证券之星",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtOHpKMUtNa1lqckExak5Fd2ozbFl0c1NjYTdRcWtPOHVyd0h4T291UVlzUjlweWhTdnNOWlRQSkM2NW1VNmE1Um05WFYyUExnb29PZTVpdTVwVVhwZlgxTVRR?oc=5",
+      "source": "Google News检索·中无人机",
+      "tier": "T3",
+      "published": "2026-12-18 06:38",
+      "relevance": "直接",
+      "match": "中无人机",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "广汽集团为什么会大幅亏损？ - 维科号",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE94WTZvZnBIV0I3TGh1NkxneEt6bndxX2luMzVWZ2tEVjZ4NHNhbWh5TTFFd3VEMGI4QUdLVWZ1bGIxRzhKTmp5SDVR?oc=5",
+      "source": "Google News检索·广汽集团",
+      "tier": "T3",
+      "published": "2026-12-17 18:13",
+      "relevance": "直接",
+      "match": "广汽集团",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "广汽集团公开一种升降机构、锁止机构、收纳装置、桌板总成、座椅总成及车辆专利 - Moomoo",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9mMzVIalNTNVpTN3F6aE5pc2lBdG96YWFrN0hhalRxRVowWDBsY3d4eXE5c3RCakszSzE2d0JmTnJ6WjdJRnZwb0ZlTEs1amhmN3l5bDktZ09sZnlm?oc=5",
+      "source": "Google News检索·广汽集团",
+      "tier": "T3",
+      "published": "2026-12-18 03:38",
+      "relevance": "直接",
+      "match": "广汽集团",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "广汽用千问办公改造20年焊接工艺，单个项目测算价值达800万元",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24adaeec2a47a59df2848bc47aa446&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261217A0FC1300&c=1371909104250836414&mkt=en-us",
+      "source": "Bing新闻检索·广汽集团",
+      "tier": "T3",
+      "published": "2026-12-17 21:31",
+      "relevance": "直接",
+      "match": "广汽集团",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "华润电力京津冀新能源公司中标康保县181MW 风电项目 - 国际风电网",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MUEI5NVRIdldQSWlvSi1IZENVYUpBVVZrRUhNWFdGNm5yOEFxdXhBbmUya2lIRUlmV3VINUgyRHBvbGpOSm9kc2NLNF9pRlJ1V0FETHV5blJOdw?oc=5",
+      "source": "Google News检索·节能风电",
+      "tier": "T3",
+      "published": "2026-12-17 08:59",
+      "relevance": "间接",
+      "match": "新能源",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "股票行情快报：节能风电（601016）12月17日主力资金净卖出1235.12万元 - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOandjMW4taTB6RGdYdXhzaXNvZjhKQmpMQnBncnBIS19tRFI2WENXWE9MNW9odjJNSktZVzNTamhIUGhQUVhXUldfSkR3aWszLUxtcUlvY3ZpWU1YQU1PMFBJVVZITWN0TGRkeE5IYkU4djhuX0l5ZW1Rc3hiWkcyeUNNWUVYdkRRT1hWZA?oc=5",
+      "source": "Google News检索·节能风电",
+      "tier": "T3",
+      "published": "2026-12-17 19:33",
+      "relevance": "直接",
+      "match": "节能风电",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "天合富家与南网能源上海公司签署战略合作协议！ - 世纪新能源网",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9hdlllSFRVMXQ5VjFVRXhxT09vd21jMWVfN0ZJeEgwOUxpOGRvVEVidTJ6eGh5U2hZWlQtSkhENXdER0pfZDNIdXFhQW43UGZtYTNNQQ?oc=5",
+      "source": "Google News检索·节能风电",
+      "tier": "T3",
+      "published": "2026-12-17 13:57",
+      "relevance": "间接",
+      "match": "新能源",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "西北首条零碳通道，正式投运 - 世纪新能源网",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBwNTlrVzhoX1lfbGU0MXVwal93dE1GUHJ5N0tUcjdFMVNWZ1dfbzU3OTltdFR5OGV2cURQbWxpVGE0d09IOGF1WUFUQ1czNm1FV3U0ZA?oc=5",
+      "source": "Google News检索·节能风电",
+      "tier": "T3",
+      "published": "2026-12-17 09:34",
+      "relevance": "间接",
+      "match": "新能源",
+      "emotion": "🟢",
+      "emotion_hits": [],
+      "signal": "🟡",
+      "impact": 1
+    },
+    {
+      "title": "重磅催化！免税概念大涨 或迎双重修复",
+      "link": "https://finance.eastmoney.com/news/11139,202612183958889174.html",
+      "source": "东方财富-合作要闻",
+      "tier": "T3",
+      "published": "2026-12-18 11:31",
+      "relevance": "主题",
+      "match": "关税",
+      "emotion": "🔴",
+      "emotion_hits": [
+        "重磅",
+        "涨停"
+      ],
+      "signal": "⚪",
+      "impact": 0
+    }
+  ],
+  "note": "机器初筛结果，待 finance-filter 降噪器做 Layer 0 预检与最终判定；不含买卖建议。"
+}
